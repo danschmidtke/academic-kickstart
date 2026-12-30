@@ -1,9 +1,10 @@
 +++
 title = "From Movement to Meaning: Eye-Movement Measures as Predictors of L1 and L2 Reading Comprehension"
 date = "2027-01-01"
+publishDate = "2026-12-30"
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
-authors = ["Stefania Kyriakidoul", "Daniel Schmidtke", "Anna L. Moro"]
+authors = ["Stefania Kyriakidou", "Daniel Schmidtke", "Anna L. Moro"]
 
 # Publication type.
 # Legend:
