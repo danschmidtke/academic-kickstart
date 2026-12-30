@@ -3,7 +3,7 @@ title = "EAL reading growth during and beyond an undergraduate transition progra
 date = "2026-06-04"
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
-authors = ["Daniel Schmidtke, Gwenyth Lu, Anna L. Moro"]
+authors = ["Daniel Schmidtke", "Gwenyth Lu", "Anna L. Moro"]
 
 # Publication type.
 # Legend:

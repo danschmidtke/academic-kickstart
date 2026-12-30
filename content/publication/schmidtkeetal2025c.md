@@ -3,7 +3,7 @@ title = "DerLex: An eye-movement database of derived word reading in English"
 date = "2025-02-01"
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
-authors = ["Daniel Schmidtke, Julie A. Van Dyke, Victor Kuperman"]
+authors = ["Daniel Schmidtke", "Julie A. Van Dyke", "Victor Kuperman"]
 
 # Publication type.
 # Legend:
