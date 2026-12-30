@@ -17,7 +17,7 @@ authors = ["Stefania Kyriakidou, Daniel Schmidtke, Anna L. Moro"]
 publication_types = ["2"]
 
 # Publication name and optional abbreviated version.
-publication = "In *Scientific Studies of Reading*, 31 109-133"
+publication = "In *Scientific Studies of Reading*, 31(1), 109-133"
 publication_short = "In *Scientific Studies of Reading*"
 
 # Abstract and optional shortened version.

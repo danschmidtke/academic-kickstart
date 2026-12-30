@@ -17,7 +17,7 @@ authors = ["Daniel Schmidtke, Seina Yamada, Anna L. Moro"]
 publication_types = ["2"]
 
 # Publication name and optional abbreviated version.
-publication = "In *Reading and Writing*, 38 195-854"
+publication = "In *Reading and Writing*, 38, 195-854"
 publication_short = "In *Reading and Writing*"
 
 # Abstract and optional shortened version.

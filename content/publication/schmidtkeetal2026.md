@@ -1,6 +1,6 @@
 +++
 title = "EAL reading growth during and beyond an undergraduate transition program: a 4-year longitudinal eye-movement study"
-date = "2025-06-04"
+date = "2026-06-04"
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
 authors = ["Daniel Schmidtke, Gwenyth Lu, Anna L. Moro"]
@@ -17,7 +17,7 @@ authors = ["Daniel Schmidtke, Gwenyth Lu, Anna L. Moro"]
 publication_types = ["2"]
 
 # Publication name and optional abbreviated version.
-publication = "In *Reading and Writing*, Online first"
+publication = "In *Reading and Writing*, 39, 1577–1601"
 publication_short = "In *Reading and Writing*"
 
 # Abstract and optional shortened version.
