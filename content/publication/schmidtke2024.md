@@ -3,7 +3,7 @@ title = "A psycholinguistic study of intergroup bias and its cultural propagatio
 date = "2024-04-14"
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
-authors = ["Daniel Schmidtke, Victor Kuperman"]
+authors = ["Daniel Schmidtke", "Victor Kuperman"]
 
 # Publication type.
 # Legend:

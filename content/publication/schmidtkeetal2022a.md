@@ -3,7 +3,7 @@ title = "Morphological knowledge in English learner university students is sensi
 date = "2022-07-19"
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
-authors = ["Daniel Schmidtke, Sadaf Rahmanian, Anna L. Moro"]
+authors = ["Daniel Schmidtke", "Sadaf Rahmanian", "Anna L. Moro"]
 
 # Publication type.
 # Legend:

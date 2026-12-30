@@ -3,7 +3,7 @@ title = "Conceptual combination during novel and existing compound word reading 
 date = "2023-01-17"
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
-authors = ["Shaina Benjamin, Daniel Schmidtke"]
+authors = ["Shaina Benjamin", "Daniel Schmidtke"]
 
 # Publication type.
 # Legend:

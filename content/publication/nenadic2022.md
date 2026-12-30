@@ -3,7 +3,7 @@ title = "Semantic Richness Effects in Isolated Spoken Word Recognition: Evidence
 date = "2022-12-23"
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
-authors = ["Filip Nenadíc, Ryan G. Podlubny, Daniel Schmidtke, Matthew C. Kelley, Benjamin V. Tucker"]
+authors = ["Filip Nenadíc", "Ryan G. Podlubny", "Daniel Schmidtke", "Matthew C. Kelley", "Benjamin V. Tucker"]
 
 # Publication type.
 # Legend:

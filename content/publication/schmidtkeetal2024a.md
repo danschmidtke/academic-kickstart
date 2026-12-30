@@ -3,7 +3,7 @@ title = "Reading experience drives L2 reading speed development: a longitudinal 
 date = "2024-01-31"
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
-authors = ["Daniel Schmidtke, Sadaf Rahmanian, Anna L. Moro"]
+authors = ["Daniel Schmidtke", "Sadaf Rahmanian", "Anna L. Moro"]
 
 # Publication type.
 # Legend:

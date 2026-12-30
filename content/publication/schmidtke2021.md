@@ -3,7 +3,7 @@ title = "Determinants of Word-Reading Development in English Learner University 
 date = "2021-10-21"
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
-authors = ["Daniel Schmidtke, Anna L. Moro"]
+authors = ["Daniel Schmidtke", "Anna L. Moro"]
 
 # Publication type.
 # Legend:

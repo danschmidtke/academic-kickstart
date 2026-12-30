@@ -3,7 +3,7 @@ title = "Bridging to academic success: the impact of reading gains in an English
 date = "2025-01-02"
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
-authors = ["Daniel Schmidtke, Seina Yamada, Anna L. Moro"]
+authors = ["Daniel Schmidtke", "Seina Yamada", "Anna L. Moro"]
 
 # Publication type.
 # Legend:

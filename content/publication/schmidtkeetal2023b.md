@@ -3,7 +3,7 @@ title = "Tracking reading development in an English language university-level br
 date = "2023-03-09"
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
-authors = ["Daniel Schmidtke, Sadaf Rahmanian, Anna L. Moro"]
+authors = ["Daniel Schmidtke", "Sadaf Rahmanian", "Anna L. Moro"]
 
 # Publication type.
 # Legend:
