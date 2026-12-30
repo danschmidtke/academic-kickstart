@@ -269,7 +269,7 @@ plugins_js  = []
 ## Marketing
 ############################
 [marketing]
-  google_analytics = "G-XEQJYWW2FJ"
+  google_analytics = ""
   google_tag_manager = ""
 
 ############################
