@@ -3,7 +3,7 @@ title = "From Movement to Meaning: Eye-Movement Measures as Predictors of L1 and
 date = "2027-01-01"
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
-authors = ["Stefania Kyriakidou", "Daniel Schmidtke", "Anna L. Moro"]
+authors = ["Stefania Kyriakidoul", "Daniel Schmidtke", "Anna L. Moro"]
 
 # Publication type.
 # Legend:
